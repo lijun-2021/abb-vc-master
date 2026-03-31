@@ -1,0 +1,89 @@
+.dropbtn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+/* 容器 <div> - 需要定位下拉内容 */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* 下拉内容 (默认隐藏) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+/* 下拉菜单的链接 */
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* 鼠标移上去后修改下拉菜单链接颜色 */
+.dropdown-content a:hover {background-color: #f1f1f1}
+
+/* 在鼠标移上去后显示下拉菜单 */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* 当下拉内容显示后修改下拉按钮的背景颜色 */
+.dropdown:hover .dropbtn {
+    background-color: #3e8e41;
+}
+
+video {
+  width: 50%;
+  height: 20%;
+  margin: 50px auto;
+  background-color: aquamarine;
+  display: block;
+}
+.flex-column-container {
+  display: flex;
+  flex-direction: column;
+  margin:10px 0;
+}
+.flex-row-container {
+  display: flex;
+  flex-direction: row;
+  margin:10px 0;
+}
+.flex-row-wrp{
+  display: flex;
+  flex-direction: row;
+  margin:10px;
+}
+.button-group{
+  height: 25px
+}
+
+.on_changes{
+  width:232px;
+  position:absolute;
+  top:61px;
+  list-style:none;
+  background:#FFF;
+  border:1px solid #000;
+  display:none;
+  padding:3px;
+}
+.on_changes li{
+  margin:0px;
+  padding:6px;
+  font-size: 14px;
+}
+.on_changes li.active{
+  background:#CEE7FF;
+}
