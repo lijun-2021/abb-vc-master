@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "p1",
+    "capacity": 100,
+    "pre_arcs": [],
+    "post_arcs": [ "t1" ],
+    "is_time_place": false,
+    "proficiency": 1,
+    "stage": 0,
+    "color": "Workpiece"
+  },
+  {
+    "id": 2,
+    "name": "p2",
+    "capacity": 100,
+    "pre_arcs": [],
+    "post_arcs": [ "t2" ],
+    "is_time_place": false,
+    "proficiency": 1,
+    "stage": 0,
+    "color": "Workpiece"
+  },
+  {
+    "id": 3,
+    "name": "p3",
+    "capacity": 1,
+    "pre_arcs": [ "t1" ],
+    "post_arcs": [ "t3" ],
+    "is_time_place": true,
+    "proficiency": 1,
+    "stage": 0,
+    "color": "OnDevice"
+  },
+  {
+    "id": 4,
+    "name": "p4",
+    "capacity": 1,
+    "pre_arcs": [ "t2" ],
+    "post_arcs": [ "t4" ],
+    "is_time_place": true,
+    "proficiency": 1,
+    "stage": 0,
+    "color": "OnDevice"
+  },
+  {
+    "id": 5,
+    "name": "p5",
+    "capacity": 100,
+    "pre_arcs": [ "t3" ],
+    "post_arcs": [],
+    "is_time_place": false,
+    "proficiency": 1,
+    "stage": 0,
+    "color": "Workpiece"
+  },
+  {
+    "id": 6,
+    "name": "p6",
+    "capacity": 100,
+    "pre_arcs": [ "t4" ],
+    "post_arcs": [],
+    "is_time_place": false,
+    "proficiency": 1,
+    "stage": 0,
+    "color": "Workpiece"
+  },
+  {
+    "id": 7,
+    "name": "p7",
+    "capacity": 100,
+    "pre_arcs": [ "t3" ],
+    "post_arcs": [ "t1" ],
+    "is_time_place": false,
+    "proficiency": 1,
+    "stage": 0,
+    "color": "Device"
+  },
+  {
+    "id": 8,
+    "name": "p8",
+    "capacity": 100,
+    "pre_arcs": ["t4"],
+    "post_arcs": [ "t2" ],
+    "is_time_place": false,
+    "proficiency": 1,
+    "stage": 0,
+    "color": "Device"
+  }
+]

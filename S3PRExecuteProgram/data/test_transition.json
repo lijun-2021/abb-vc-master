@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "t1",
+    "pre_arcs": [ "p1", "p7" ],
+    "post_arcs": [ "p3" ]
+  },
+  {
+    "id": 2,
+    "name": "t2",
+    "pre_arcs": [ "p3" ],
+    "post_arcs": [ "p5", "p7" ]
+  },
+  {
+    "id": 3,
+    "name": "t3",
+    "pre_arcs": [ "p2", "p8" ],
+    "post_arcs": [ "p4" ]
+  },
+  {
+    "id": 4,
+    "name": "t4",
+    "pre_arcs": [ "p4" ],
+    "post_arcs": [ "p6", "p8" ]
+  }
+
+]

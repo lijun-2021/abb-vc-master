@@ -1,0 +1,30 @@
+[
+  {
+    "ID": 0,
+    "per_worktime": [ 0, 6, 44, 5, 33, 6, 6, 6, 70 ],
+    "nameID": "K01",
+    "serialID": "3008",
+    "orderID": "503993128"
+  },
+  {
+    "ID": 1,
+    "per_worktime": [ 0, 6, 44, 5, 33, 6, 6, 6, 70 ],
+    "nameID": "K02",
+    "serialID": "3008",
+    "orderID": "503993128"
+  },
+  {
+    "ID": 2,
+    "per_worktime": [ 0, 6, 44, 5, 33, 6, 6, 6, 70 ],
+    "nameID": "K03",
+    "serialID": "3008",
+    "orderID": "503993128"
+  },
+  {
+    "ID": 3,
+    "per_worktime": [ 0, 6, 44, 5, 33, 6, 6, 6, 70 ],
+    "nameID": "K04",
+    "serialID": "3008",
+    "orderID": "503993128"
+  }
+]

@@ -1,0 +1,28 @@
+# ==============================================
+# 专为 VS C++ 项目生成的 gitignore（自动忽略大文件）
+# ==============================================
+
+# 忽略 S3PRExecuteProgram 下的所有编译输出
+S3PRExecuteProgram/x64/
+S3PRExecuteProgram/Debug/
+S3PRExecuteProgram/Release/
+
+# 忽略根目录的编译输出
+x64/
+Debug/
+Release/
+ipch/
+
+# 忽略 VS 缓存
+.vs/
+*.vcxproj.user
+*.suo
+
+# 忽略二进制文件
+*.exe
+*.obj
+*.pdb
+*.dll
+*.lib
+*.tlog
+*.recipe
